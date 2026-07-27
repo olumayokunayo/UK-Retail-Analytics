@@ -1,0 +1,61 @@
+store_id,store_name,city,region,store_type,opening_date
+S001,BritMart 1,Liverpool,Scotland,Retail,2014-03-13
+S002,BritMart 2,Liverpool,North East,Retail,2012-03-04
+S003,BritMart 3,Glasgow,Yorkshire & Humber,Express,2012-07-31
+S004,BritMart 4,Glasgow,South East,Superstore,2014-02-15
+S005,BritMart 5,Glasgow,Wales,Superstore,2016-11-16
+S006,BritMart 6,Cardiff,South West,Superstore,2009-12-20
+S007,BritMart 7,Nottingham,Wales,Express,2020-05-03
+S008,BritMart 8,Glasgow,North West,Retail,2016-09-16
+S009,BritMart 9,Newcastle,South West,Retail,2016-07-10
+S010,BritMart 10,Sheffield,South East,Express,2021-06-22
+S011,BritMart 11,Newcastle,East Midlands,Retail,2015-10-10
+S012,BritMart 12,Birmingham,East Midlands,Express,2023-12-11
+S013,BritMart 13,Sheffield,Wales,Superstore,2015-01-15
+S014,BritMart 14,Sheffield,West Midlands,Retail,2007-02-11
+S015,BritMart 15,Leeds,North East,Superstore,2016-06-16
+S016,BritMart 16,Sheffield,Scotland,Retail,2021-01-15
+S017,BritMart 17,Cardiff,South East,Superstore,2013-05-09
+S018,BritMart 18,Glasgow,North West,Superstore,2021-02-04
+S019,BritMart 19,Liverpool,North East,Superstore,2018-05-29
+S020,BritMart 20,Liverpool,Yorkshire & Humber,Express,2012-07-15
+S021,BritMart 21,Sheffield,West Midlands,Express,2017-09-27
+S022,BritMart 22,Manchester,East Midlands,Express,2011-11-29
+S023,BritMart 23,Glasgow,South East,Superstore,2011-07-19
+S024,BritMart 24,Sheffield,West Midlands,Retail,2012-04-03
+S025,BritMart 25,Bristol,Scotland,Express,2007-01-11
+S026,BritMart 26,Nottingham,North East,Retail,2009-04-28
+S027,BritMart 27,Leeds,West Midlands,Superstore,2014-11-17
+S028,BritMart 28,Birmingham,South East,Express,2012-06-23
+S029,BritMart 29,Sheffield,Wales,Superstore,2010-05-03
+S030,BritMart 30,Glasgow,South West,Retail,2011-03-29
+S031,BritMart 31,Cardiff,London,Retail,2009-09-16
+S032,BritMart 32,Coventry,Yorkshire & Humber,Superstore,2017-08-12
+S033,BritMart 33,Nottingham,West Midlands,Retail,2013-10-31
+S034,BritMart 34,Sheffield,East Midlands,Superstore,2012-05-30
+S035,BritMart 35,Bristol,West Midlands,Express,2021-02-03
+S036,BritMart 36,Birmingham,North East,Superstore,2007-12-15
+S037,BritMart 37,Glasgow,Scotland,Express,2010-12-23
+S038,BritMart 38,Newcastle,South East,Retail,2015-03-10
+S039,BritMart 39,Leeds,North West,Retail,2011-12-27
+S040,BritMart 40,Leeds,Scotland,Superstore,2023-01-19
+S041,BritMart 41,London,West Midlands,Retail,2007-06-21
+S042,BritMart 42,Bristol,London,Retail,2022-07-26
+S043,BritMart 43,Bristol,North West,Retail,2018-11-30
+S044,BritMart 44,Sheffield,South East,Superstore,2021-10-29
+S045,BritMart 45,Nottingham,South East,Superstore,2023-01-17
+S046,BritMart 46,Birmingham,Scotland,Express,2009-03-17
+S047,BritMart 47,London,Yorkshire & Humber,Express,2006-10-28
+S048,BritMart 48,Bristol,Yorkshire & Humber,Superstore,2006-11-03
+S049,BritMart 49,Newcastle,Wales,Superstore,2007-08-23
+S050,BritMart 50,Leeds,Wales,Superstore,2021-07-15
+S051,BritMart 51,Coventry,Scotland,Superstore,2015-07-29
+S052,BritMart 52,Leeds,West Midlands,Superstore,2005-11-24
+S053,BritMart 53,Bristol,South East,Express,2011-03-16
+S054,BritMart 54,London,North East,Retail,2006-10-25
+S055,BritMart 55,Liverpool,London,Superstore,2011-06-01
+S056,BritMart 56,Sheffield,Scotland,Superstore,2021-07-18
+S057,BritMart 57,Bristol,North East,Retail,2023-01-01
+S058,BritMart 58,Manchester,East Midlands,Superstore,2012-09-24
+S059,BritMart 59,Bristol,West Midlands,Retail,2017-05-12
+S060,BritMart 60,Nottingham,West Midlands,Express,2006-04-12
