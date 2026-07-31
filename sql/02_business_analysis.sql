@@ -237,3 +237,169 @@ JOIN products p
 ON oi.product_id = p.product_id
 GROUP BY p.brand
 ORDER BY revenue DESC;
+
+-- =============================================
+-- Customer Analysis
+-- =============================================
+
+-- Top customers by revenue
+
+SELECT
+    CONCAT(c.first_name, ' ',  c.last_name) AS customer_name,
+    ROUND(SUM(oi.sales_amount),2) AS revenue
+FROM customers c
+JOIN orders o
+    ON c.customer_id = o.customer_id
+JOIN order_items oi
+    ON o.order_id = oi.order_id
+GROUP BY customer_name
+ORDER BY revenue DESC
+LIMIT 10;
+
+-- Top customers by orders
+
+SELECT
+    CONCAT(c.first_name, ' ',  c.last_name) AS customer_name,
+    COUNT(DISTINCT o.order_id) AS total_orders
+FROM customers c
+JOIN orders o
+    ON c.customer_id = o.customer_id
+GROUP BY customer_name
+ORDER BY total_orders DESC
+LIMIT 10;
+
+-- Average order value by customer
+
+SELECT
+    CONCAT(c.first_name, ' ', c.last_name) AS customer_name,
+    COUNT(DISTINCT o.order_id) AS total_orders,
+    ROUND(SUM(oi.sales_amount),2) AS total_revenue,
+    ROUND(SUM(oi.sales_amount) / COUNT(DISTINCT o.order_id),2) AS avg_order_value
+FROM customers c
+JOIN orders o
+    ON c.customer_id = o.customer_id
+JOIN order_items oi
+    ON o.order_id = oi.order_id
+GROUP BY c.customer_id, c.first_name, c.last_name
+ORDER BY avg_order_value DESC
+LIMIT 10;
+
+-- Revenue by gender
+
+SELECT
+    c.gender,
+    ROUND(SUM(oi.sales_amount),2) AS revenue
+FROM customers c
+JOIN orders o
+    ON c.customer_id = o.customer_id
+JOIN order_items oi
+    ON o.order_id = oi.order_id
+GROUP BY c.gender;
+
+-- Revenue by age group
+
+SELECT
+    CASE
+        WHEN TIMESTAMPDIFF(YEAR, date_of_birth, CURDATE()) < 25 THEN '18-24'
+        WHEN TIMESTAMPDIFF(YEAR, date_of_birth, CURDATE()) BETWEEN 25 AND 34 THEN '25-34'
+        WHEN TIMESTAMPDIFF(YEAR, date_of_birth, CURDATE()) BETWEEN 35 AND 44 THEN '35-44'
+        WHEN TIMESTAMPDIFF(YEAR, date_of_birth, CURDATE()) BETWEEN 45 AND 54 THEN '45-54'
+        WHEN TIMESTAMPDIFF(YEAR, date_of_birth, CURDATE()) BETWEEN 55 AND 64 THEN '55-64'
+        ELSE '65+'
+    END AS age_group,
+    ROUND(SUM(oi.sales_amount),2) AS revenue
+FROM customers c
+JOIN orders o
+    ON c.customer_id = o.customer_id
+JOIN order_items oi
+    ON o.order_id = oi.order_id
+GROUP BY age_group
+ORDER BY revenue DESC;
+
+-- =============================================
+-- Sales reps performance Analysis
+-- =============================================
+
+--  Top Sales Representatives by Revenue
+
+SELECT 
+    s.full_name AS sales_rep,
+    s.sales_rep_id,
+    ROUND(SUM(oi.sales_amount),2) AS total_revenue
+FROM sales_reps s
+JOIN orders o
+    ON s.sales_rep_id = o.sales_rep_id
+JOIN order_items oi
+    ON o.order_id = oi.order_id
+GROUP BY s.full_name, s.sales_rep_id
+ORDER BY total_revenue DESC;
+
+
+-- Sales Representatives by Number of Orders
+
+SELECT
+    s.full_name AS sales_rep,
+    s.sales_rep_id,
+    COUNT(DISTINCT o.order_id) AS total_orders
+FROM sales_reps s
+JOIN orders o
+    ON s.sales_rep_id = o.sales_rep_id
+GROUP BY s.full_name, s.sales_rep_id
+ORDER BY total_orders DESC;
+
+
+-- Average Revenue per Order by Sales Representative
+
+SELECT
+    s.full_name AS sales_rep,
+    COUNT(DISTINCT o.order_id) AS total_orders,
+    ROUND(SUM(oi.sales_amount),2) AS total_revenue,
+    ROUND(SUM(oi.sales_amount) / COUNT(DISTINCT o.order_id),2) AS avg_revenue_per_order
+FROM sales_reps s
+JOIN orders o
+    ON s.sales_rep_id = o.sales_rep_id
+JOIN order_items oi
+    ON o.order_id = oi.order_id
+GROUP BY s.sales_rep_id, s.full_name
+ORDER BY avg_revenue_per_order DESC
+LIMIT 10;
+
+-- =============================================
+-- Returns Analysis
+-- =============================================
+
+-- Returns by reason
+
+SELECT
+    reason,
+    COUNT(*) AS total_returns
+FROM returns
+GROUP BY reason
+ORDER BY total_returns DESC;
+
+-- Returns by product category
+
+SELECT
+    p.category,
+    COUNT(r.return_id) AS total_returns
+FROM returns r
+JOIN order_items oi
+    ON r.order_id = oi.order_id
+JOIN products p
+    ON oi.product_id = p.product_id
+GROUP BY p.category
+ORDER BY total_returns DESC;
+
+
+-- Financial impact of returns
+
+SELECT
+    p.category,
+    ROUND(SUM(oi.sales_amount),2) AS returned_revenue
+FROM returns r
+JOIN order_items oi
+    ON r.order_id = oi.order_id
+JOIN products p
+    ON oi.product_id = p.product_id
+GROUP BY p.category
+ORDER BY returned_revenue DESC;

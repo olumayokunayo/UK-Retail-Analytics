@@ -229,3 +229,289 @@ Monthly revenue analysis was conducted to identify sales trends, seasonal patter
 - Maintain strong partnerships with high-performing brands.
 - Analyse customer demand by brand to support purchasing decisions.
 - Review lower-performing brands for pricing, marketing, or product strategy improvements.
+
+# Customer Revenue Analysis
+
+## Top 10 Customers by Revenue
+
+| Customer | Revenue |
+| Josh Smith | £59,473.20 |
+| Nathan Smith | £50,852.76 |
+| Kelly Davies | £41,166.55 |
+| Catherine Jones | £40,943.16 |
+| Brian Jones | £39,113.47 |
+| Barbara Jones | £34,564.36 |
+| Martin Smith | £34,315.11 |
+| Damian Smith | £33,763.96 |
+| Katherine Smith | £33,236.82 |
+| Graham Jones | £33,125.13 |
+
+## Key Insights
+
+- Josh Smith was the highest-spending customer, generating £59.5K in revenue.
+- The top customers contribute significantly to overall sales and represent valuable long-term relationships.
+- Retaining high-value customers can have a direct impact on future revenue growth.
+
+## Business Recommendations
+
+- Develop loyalty programmes for high-value customers.
+- Offer personalised promotions based on purchase history.
+- Monitor customer spending trends to identify opportunities for upselling and retention.
+
+# Customer Order Analysis
+
+## Top 10 Customers by Number of Orders
+
+| Customer | Total Orders |
+| Josh Smith | 52 |
+| Nathan Smith | 46 |
+| Catherine Jones | 40 |
+| Martin Smith | 38 |
+| Brian Jones | 35 |
+| Damian Smith | 35 |
+| Charlene Smith | 34 |
+| Graham Jones | 34 |
+| Kelly Davies | 32 |
+| Mitchell Smith | 32 |
+
+## Key Insights
+
+- Josh Smith placed the highest number of orders with 52 purchases.
+- Several customers appear in both the highest revenue and highest order lists, indicating strong customer loyalty.
+- Frequent customers are valuable for maintaining consistent sales.
+
+## Business Recommendations
+
+- Reward repeat customers through loyalty programmes.
+- Encourage repeat purchases with personalised offers.
+- Track customer activity to identify and retain high-value shoppers.
+
+# Customer Average Order Value Analysis
+
+## Customers with Highest Average Order Value
+
+| Customer | Total Orders | Total Revenue | Average Order Value |
+| Neil Fleming | 3 | £9,008.68 | £3,002.89 |
+| Melanie Warren | 3 | £8,137.68 | £2,712.56 |
+| Linda Hussain | 1 | £2,694.64 | £2,694.64 |
+| Thomas Evans | 3 | £7,759.77 | £2,586.59 |
+| Charlene Akhtar | 2 | £5,110.46 | £2,555.23 |
+| Lynn Johnson | 2 | £5,078.02 | £2,539.01 |
+| Debra Bradshaw | 1 | £2,528.92 | £2,528.92 |
+| Shane Williams | 1 | £2,507.97 | £2,507.97 |
+| Eileen Murphy | 2 | £4,988.71 | £2,494.36 |
+| Maurice Holt | 2 | £4,979.57 | £2,489.79 |
+
+## Key Insights
+
+- Neil Fleming recorded the highest average order value at £3,002.89 per order.
+- High average order value customers are not always the customers with the highest number of purchases.
+- Some customers generate significant revenue through fewer, higher-value transactions.
+
+## Business Recommendations
+
+- Create targeted offers for high-value customers to encourage repeat purchases.
+- Analyse products purchased by high-value customers to identify premium sales opportunities.
+- Combine average order value with order frequency to identify the most valuable customer segments.
+
+# Customer Revenue by Gender
+
+## Revenue Distribution
+
+| Gender | Revenue |
+| Female | £61,340,728.29 |
+| Male | £61,138,500.40 |
+
+## Key Insights
+
+- Revenue was almost evenly split between male and female customers.
+- Female customers generated slightly higher revenue, but the difference was minimal.
+- The balanced distribution suggests broad customer appeal across both groups.
+
+## Business Recommendations
+
+- Maintain inclusive marketing strategies across customer segments.
+- Analyse purchasing behaviour by product category to identify specific preferences.
+- Use customer demographics alongside buying patterns to improve targeting.
+
+# Customer Revenue by Age Group
+
+## Revenue Contribution by Age Segment
+
+| Age Group | Revenue |
+| 65+ | £37,852,400.44 |
+| 25-34 | £18,109,731.01 |
+| 35-44 | £18,067,136.87 |
+| 55-64 | £17,957,312.71 |
+| 45-54 | £17,876,367.45 |
+| 18-24 | £12,616,280.21 |
+
+## Key Insights
+
+- Customers aged 65+ generated the highest revenue, contributing £37.9M.
+- Revenue from customers aged 25–64 was relatively consistent, with each group contributing around £18M.
+- The 18–24 age group generated the lowest revenue, suggesting lower purchasing power or reduced engagement.
+
+## Business Recommendations
+
+- Focus retention strategies on the 65+ customer segment, as they represent the highest-value group.
+- Explore targeted campaigns to increase engagement among younger customers.
+- Analyse product preferences by age group to improve marketing and product recommendations.
+
+# Sales Representative Performance Analysis
+
+## Top Sales Representatives by Revenue
+
+| Sales Representative | Revenue |
+| Ms Stacey Moore | £921,831.38 |
+| Ms Alice Wilson | £913,826.78 |
+| Leanne Taylor-Perry | £894,793.42 |
+| Reece Shah | £880,776.94 |
+| Rachael Hunt | £874,424.30 |
+| Caroline Taylor | £867,777.67 |
+| Aaron Davis | £865,378.15 |
+| Miss Donna Bennett | £865,216.96 |
+| Gerard Marshall | £864,758.04 |
+| Hannah Bradshaw | £864,269.18 |
+
+## Key Insights
+
+- Ms Stacey Moore generated the highest sales revenue, exceeding £921K.
+- Revenue across the sales team is fairly balanced, with many representatives generating between £750K and £920K.
+- The relatively small gap between the highest and lowest performers suggests a consistently performing sales team rather than reliance on a few individuals.
+
+## Business Recommendations
+
+- Review the sales approaches used by top-performing representatives and share best practices across the team.
+- Measure sales performance alongside order volume and customer satisfaction to provide a balanced evaluation.
+- Introduce performance incentives to encourage continued growth while maintaining service quality.
+
+# Sales Representative Workload Analysis
+
+## Top Sales Representatives by Orders Handled
+
+| Sales Representative | Orders Handled |
+| Ms Stacey Moore | 893 |
+| Ms Alice Wilson | 881 |
+| Hannah Bradshaw | 859 |
+| Margaret Smith | 858 |
+| Reece Shah | 849 |
+| Caroline Taylor | 848 |
+| Leanne Taylor-Perry | 844 |
+| Carl Richardson | 843 |
+| Elliott Smith | 838 |
+| Harry Parsons | 838 |
+
+## Key Insights
+
+- Ms Stacey Moore handled the highest number of customer orders (893), matching her position as the highest revenue-generating sales representative.
+- Most representatives processed between 740 and 890 orders, indicating a fairly even distribution of workload across the sales team.
+- The close alignment between order volume and revenue suggests that higher sales are primarily driven by handling more customer orders rather than significantly larger transactions.
+
+## Business Recommendations
+
+- Continue monitoring workload to ensure orders are distributed evenly across the sales team.
+- Evaluate performance using both revenue and order volume to identify highly productive representatives.
+- Investigate whether top-performing representatives follow sales practices that can be shared with the wider team.
+
+# Sales Representative Efficiency Analysis
+
+## Top Sales Representatives by Average Revenue per Order
+
+| Sales Representative | Orders | Revenue | Average Revenue per Order |
+| Gregory Jordan | 780 | £830,223.38 | £1,064.39 |
+| Leanne Taylor-Perry | 844 | £894,793.42 | £1,060.18 |
+| Mrs Jade Hill | 791 | £837,963.74 | £1,059.37 |
+| Alice Gardner-Miller | 810 | £857,490.88 | £1,058.63 |
+| Harry Thompson | 728 | £770,550.68 | £1,058.45 |
+| Philip Taylor | 778 | £822,472.89 | £1,057.16 |
+| Howard Adams | 773 | £816,992.45 | £1,056.91 |
+| Janet Taylor | 780 | £823,294.45 | £1,055.51 |
+| Miss Amanda Dixon | 765 | £807,327.93 | £1,055.33 |
+| Rosemary Atkins | 811 | £853,143.35 | £1,051.96 |
+
+## Key Insights
+
+- Gregory Jordan achieved the highest average revenue per order at £1,064.39.
+- Several representatives generated similar average order values, indicating consistent selling performance across the team.
+- Some representatives with fewer orders still achieved high average revenue, suggesting a focus on higher-value sales rather than volume.
+
+## Business Recommendations
+
+- Recognise representatives who consistently secure higher-value orders.
+- Share sales techniques used by top performers with the wider team.
+- Balance performance reviews using three measures: total revenue, order volume, and average revenue per order.
+
+# Returns Analysis
+
+## Returns by Reason
+
+| Return Reason | Total Returns |
+| Wrong item | 3,126 |
+| Changed mind | 3,073 |
+| Damaged item | 3,063 |
+| Late delivery | 3,025 |
+| Faulty product | 3,023 |
+
+## Key Insights
+
+- Wrong item was the most common return reason with 3,126 returns.
+- Return reasons were fairly evenly distributed, with only a small difference between the highest and lowest categories.
+- The results suggest returns stem from multiple operational issues rather than a single recurring problem.
+
+## Business Recommendations
+
+- Improve order picking and packing accuracy to reduce incorrect shipments.
+- Strengthen product quality checks before dispatch.
+- Review delivery performance with logistics partners.
+- Analyse return reasons by product category to identify recurring issues.
+
+# Returns by Product Category
+
+## Category Return Volume
+
+| Category | Total Returns |
+| Health & Beauty | 7,463 |
+| Clothing | 7,071 |
+| Sports | 6,694 |
+| Electronics | 6,400 |
+| Home | 6,350 |
+| Groceries | 6,344 |
+| Toys | 5,752 |
+
+## Key Insights
+
+- Health & Beauty recorded the highest number of returns with 7,463.
+- Toys had the lowest return volume with 5,752 returns.
+- Return levels are relatively close across categories, suggesting returns are not limited to one specific product area.
+
+## Business Recommendations
+
+- Review Health & Beauty products to identify common causes of returns.
+- Analyse whether returns are linked to product quality, customer expectations, or incorrect descriptions.
+- Improve product information and quality checks to reduce avoidable returns.
+
+# Financial Impact of Returns
+
+## Returned Revenue by Category
+
+| Category | Returned Revenue |
+| Health & Beauty | £2,562,747.97 |
+| Clothing | £2,478,494.15 |
+| Electronics | £2,318,017.89 |
+| Sports | £2,305,482.13 |
+| Home | £2,193,757.04 |
+| Groceries | £2,076,593.57 |
+| Toys | £1,766,650.73 |
+
+## Key Insights
+
+- Health & Beauty had the highest financial impact from returns, with approximately £2.56M in returned sales value.
+- Clothing and Electronics also contributed significantly to returned revenue.
+- Categories with higher sales volume also tend to have a larger financial impact from returns.
+
+## Business Recommendations
+
+- Prioritise return investigations in Health & Beauty and Clothing categories.
+- Analyse whether returns are caused by product quality, inaccurate descriptions, or customer expectations.
+- Monitor return value alongside sales revenue to identify products with high financial risk.
