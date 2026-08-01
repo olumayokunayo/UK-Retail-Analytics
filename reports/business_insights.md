@@ -515,3 +515,91 @@ Monthly revenue analysis was conducted to identify sales trends, seasonal patter
 - Prioritise return investigations in Health & Beauty and Clothing categories.
 - Analyse whether returns are caused by product quality, inaccurate descriptions, or customer expectations.
 - Monitor return value alongside sales revenue to identify products with high financial risk.
+
+# Top Performing Stores (Revenue Ranking)
+
+## Store Revenue Ranking
+
+| Rank | Store | Revenue |
+| 1 | BritMart 9 | £2,151,237.03 |
+| 2 | BritMart 60 | £2,139,498.42 |
+| 3 | BritMart 39 | £2,123,497.94 |
+| 4 | BritMart 12 | £2,119,057.05 |
+| 5 | BritMart 14 | £2,118,172.23 |
+| 6 | BritMart 7 | £2,114,928.87 |
+| 7 | BritMart 48 | £2,112,322.46 |
+| 8 | BritMart 41 | £2,101,691.02 |
+| 9 | BritMart 34 | £2,097,624.05 |
+| 10 | BritMart 27 | £2,092,809.26 |
+
+## Key Insights
+
+- BritMart 9 was the highest-performing store, generating approximately £2.15M in revenue.
+- Revenue differences between the top stores are relatively small, indicating consistent performance across locations.
+- The ranking shows no single store dominates sales, suggesting a balanced retail network.
+
+## Business Recommendations
+
+- Analyse successful practices from top-ranked stores and apply them across other locations.
+- Investigate factors influencing store performance, such as customer demographics, product mix, and local demand.
+- Continue monitoring store-level revenue trends to identify opportunities for growth.
+
+# Top Customers by Revenue
+
+## Overview
+
+Customer revenue analysis was performed to identify the highest-value customers based on total sales contribution.
+
+## Findings
+
+| Rank | Customer | Revenue |
+| 1 | Michael Hardy | £26,379.04 |
+| 2 | Megan Patel | £25,093.36 |
+| 3 | Catherine Walker | £21,012.80 |
+| 4 | Leonard Chapman | £20,360.61 |
+| 5 | Stacey Anderson | £20,219.26 |
+| 6 | Jonathan Hawkins | £19,826.91 |
+| 7 | Josephine Thomas | £19,658.23 |
+| 8 | Rebecca Thompson | £19,456.65 |
+| 9 | Joseph Collins | £19,230.72 |
+| 10 | Holly Clarke | £19,054.60 |
+
+## Key Observations
+
+- Michael Hardy generated the highest customer revenue at £26.4K.
+- The top 10 customers contributed significantly to overall sales performance.
+- Revenue differences between top customers are relatively small, suggesting a balanced customer base rather than dependency on one customer.
+
+## Business Recommendations
+
+- Develop loyalty programmes for high-value customers.
+- Analyse purchasing patterns to encourage repeat purchases.
+- Use targeted promotions to increase customer lifetime value.
+
+# Monthly Revenue Growth Analysis
+
+## Overview
+
+Monthly revenue changes were analysed to identify growth patterns, declines, and periods of stronger sales performance from January 2023 to December 2025.
+
+## Key Findings
+
+- Revenue showed consistent month-to-month movement, with changes generally remaining within a stable range.
+- The largest revenue increase occurred in July 2024, with growth of £226.5K compared with the previous month.
+- The largest decline occurred in November 2025, with revenue decreasing by £211.3K.
+- Strong growth periods were also observed in:
+  - March 2024 (+£232.2K)
+  - October 2025 (+£164.7K)
+  - December 2023 (+£139.4K)
+
+## Business Insights
+
+- Revenue fluctuations appear seasonal rather than indicating major instability.
+- Mid-year and year-end periods showed stronger sales performance.
+- Short-term declines provide opportunities for targeted promotions and customer engagement campaigns.
+
+## Recommendations
+
+- Investigate factors driving strong months such as July 2024 and March 2024.
+- Introduce marketing campaigns during weaker periods, particularly February and November.
+- Monitor monthly trends regularly to support sales forecasting and planning.

@@ -403,3 +403,110 @@ JOIN products p
     ON oi.product_id = p.product_id
 GROUP BY p.category
 ORDER BY returned_revenue DESC;
+
+-- Top performing stores using cte
+
+WITH store_revenue AS (
+    SELECT
+        s.store_name,
+        s.store_id,
+        ROUND(SUM(oi.sales_amount),2) AS total_revenue
+    FROM stores s
+    JOIN orders o
+        ON s.store_id = o.store_id
+    JOIN order_items oi
+        ON o.order_id = oi.order_id
+    GROUP BY s.store_name, s.store_id
+)
+
+SELECT
+    store_name,
+    total_revenue,
+    RANK() OVER (ORDER BY total_revenue DESC) AS store_rank
+FROM store_revenue
+LIMIT 10;
+
+-- Products Performing Above Average Revenue
+
+SELECT
+    p.product_name,
+    ROUND(SUM(oi.sales_amount),2) AS revenue
+FROM products p
+JOIN order_items oi
+    ON p.product_id = oi.product_id
+GROUP BY p.product_name
+HAVING revenue > (
+    SELECT AVG(product_revenue)
+    FROM (
+        SELECT
+            SUM(sales_amount) AS product_revenue
+        FROM order_items
+        GROUP BY product_id
+    ) AS avg_products
+)
+ORDER BY revenue DESC;
+
+-- Customer Revenue Ranking
+
+WITH customer_sales AS (
+    SELECT
+        CONCAT(c.first_name,' ',c.last_name) AS customer_name,
+        ROUND(SUM(oi.sales_amount),2) AS revenue
+    FROM customers c
+    JOIN orders o
+        ON c.customer_id = o.customer_id
+    JOIN order_items oi
+        ON o.order_id = oi.order_id
+    GROUP BY c.customer_id
+)
+
+SELECT
+    customer_name,
+    revenue,
+    RANK() OVER(ORDER BY revenue DESC) AS customer_rank
+FROM customer_sales
+LIMIT 10;
+
+-- Sales Representative Performance Ranking
+
+WITH sales_rep_performance AS (
+    SELECT
+        s.full_name AS sales_rep,
+        ROUND(SUM(oi.sales_amount),2) AS revenue
+    FROM sales_reps s
+    JOIN orders o
+        ON s.sales_rep_id = o.sales_rep_id
+    JOIN order_items oi
+        ON o.order_id = oi.order_id
+    GROUP BY s.sales_rep_id
+)
+
+SELECT
+    sales_rep,
+    revenue,
+    DENSE_RANK() OVER(
+        ORDER BY revenue DESC
+    ) AS performance_rank
+FROM sales_rep_performance;
+
+-- Monthly Revenue Growth Analysis
+
+WITH monthly_sales AS (
+    SELECT
+        DATE_FORMAT(order_date,'%Y-%m') AS month,
+        SUM(oi.sales_amount) AS revenue
+    FROM orders o
+    JOIN order_items oi
+        ON o.order_id = oi.order_id
+    GROUP BY month
+)
+
+SELECT
+    month,
+    ROUND(revenue,2) AS revenue,
+    ROUND(
+        revenue - LAG(revenue) OVER(
+            ORDER BY month
+        ),2
+    ) AS revenue_change
+FROM monthly_sales;
