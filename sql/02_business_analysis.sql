@@ -8,9 +8,8 @@
 -- =============================================
 
 SELECT
-    ROUND(SUM(sales_amount),2) AS total_revenue
+    SUM(sales_amount) AS total_revenue
 FROM order_items;
-
 
 -- =============================================
 -- TOTAL PROFIT
@@ -259,12 +258,16 @@ LIMIT 10;
 -- Top customers by orders
 
 SELECT
-    CONCAT(c.first_name, ' ',  c.last_name) AS customer_name,
+    c.customer_id,
+    CONCAT(c.first_name, ' ', c.last_name) AS customer_name,
     COUNT(DISTINCT o.order_id) AS total_orders
 FROM customers c
 JOIN orders o
     ON c.customer_id = o.customer_id
-GROUP BY customer_name
+GROUP BY
+    c.customer_id,
+    c.first_name,
+    c.last_name
 ORDER BY total_orders DESC
 LIMIT 10;
 
